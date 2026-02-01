@@ -1,0 +1,7 @@
+{
+  "name": "Mimic Health - Bell's Palsy Support",
+  "description": "A compassionate companion for Bell's palsy recovery, featuring guided exercises, progress tracking, and AI-powered support.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
